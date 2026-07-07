@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página de inscripción académica">
+    <meta name="author" content="Tu Nombre">
+    <title>Inscripción Académica</title>
+</head>
+
+<body>
+
+    <h1>Inscripción Académica</h1>
+
+    <p>
+        Bienvenido. Consulta el horario de clases y completa el formulario de inscripción.
+    </p>
+
+    <h2>Horario de Clases</h2>
+
+    <table border="1" cellpadding="8">
+
+        <tr>
+            <th>Día</th>
+            <th>Hora</th>
+            <th>Docente</th>
+            <th>Temas</th>
+        </tr>
+
+        <tr>
+            <td>Lunes</td>
+            <td>8:00 - 10:00</td>
+            <td>Juan Pérez</td>
+            <td>
+                <ul>
+                    <li>HTML</li>
+                    <li>Estructura</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Martes</td>
+            <td>10:00 - 12:00</td>
+            <td>María Gómez</td>
+            <td>
+                <ul>
+                    <li>Etiquetas</li>
+                    <li>Párrafos</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Miércoles</td>
+            <td>8:00 - 10:00</td>
+            <td>Carlos Ruiz</td>
+            <td>
+                <ul>
+                    <li>Listas</li>
+                    <li>Tablas</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Jueves</td>
+            <td>2:00 - 4:00</td>
+            <td>Ana Torres</td>
+            <td>
+                <ul>
+                    <li>Formularios</li>
+                    <li>Inputs</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Viernes</td>
+            <td>9:00 - 11:00</td>
+            <td>Luis Martínez</td>
+            <td>
+                <ul>
+                    <li>Práctica</li>
+                    <li>Evaluación</li>
+                </ul>
+            </td>
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <h2>Recomendaciones</h2>
+
+    <ol>
+        <li>Llegar puntual.</li>
+        <li>Llevar computador portátil.</li>
+        <li>Participar activamente.</li>
+        <li>Realizar las prácticas propuestas.</li>
+    </ol>
+
+    <blockquote>
+        "El aprendizaje nunca agota la mente." — Leonardo da Vinci.
+    </blockquote>
+
+    <hr>
+
+    <h2>Formulario de Inscripción</h2>
+
+    <form>
+
+        <label>Nombre completo:</label><br>
+        <input type="text" name="nombre"><br><br>
+
+        <label>Correo electrónico:</label><br>
+        <input type="email" name="correo"><br><br>
+
+        <label>Teléfono:</label><br>
+        <input type="tel" name="telefono"><br><br>
+
+        <label>Fecha de nacimiento:</label><br>
+        <input type="date" name="fecha"><br><br>
+
+        <label>Género:</label><br>
+
+        <input type="radio" name="genero" value="Masculino"> Masculino
+
+        <input type="radio" name="genero" value="Femenino"> Femenino
+
+        <br><br>
+
+        <label>Curso de interés:</label><br>
+
+        <input type="checkbox" value="HTML"> HTML<br>
+
+        <input type="checkbox" value="CSS"> CSS<br>
+
+        <input type="checkbox" value="JavaScript"> JavaScript<br>
+
+        <input type="checkbox" value="Python"> Python<br><br>
+
+        <input type="submit" value="Inscribirme">
+
+    </form>
+
+</body>
+
+</html>

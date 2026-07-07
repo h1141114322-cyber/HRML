@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario de registro">
+    <meta name="author" content="Tu Nombre">
+    <title>Formulario de Registro</title>
+</head>
+
+<body>
+
+    <h1>Formulario de Registro</h1>
+
+    <p>
+        Complete la siguiente información para participar en la actividad académica.
+    </p>
+
+    <form>
+
+        <label for="nombre">Nombre completo:</label><br>
+        <input type="text" id="nombre" name="nombre"><br><br>
+
+        <label for="correo">Correo electrónico:</label><br>
+        <input type="email" id="correo" name="correo"><br><br>
+
+        <label for="telefono">Teléfono:</label><br>
+        <input type="tel" id="telefono" name="telefono"><br><br>
+
+        <label for="fecha">Fecha de nacimiento:</label><br>
+        <input type="date" id="fecha" name="fecha"><br><br>
+
+        <label>Género:</label><br>
+
+        <input type="radio" id="masculino" name="genero" value="Masculino">
+        <label for="masculino">Masculino</label>
+
+        <input type="radio" id="femenino" name="genero" value="Femenino">
+        <label for="femenino">Femenino</label>
+
+        <br><br>
+
+        <label>Áreas de interés:</label><br>
+
+        <input type="checkbox" id="html" name="curso" value="HTML">
+        <label for="html">HTML</label><br>
+
+        <input type="checkbox" id="css" name="curso" value="CSS">
+        <label for="css">CSS</label><br>
+
+        <input type="checkbox" id="javascript" name="curso" value="JavaScript">
+        <label for="javascript">JavaScript</label>
+
+        <br><br>
+
+        <input type="submit" value="Enviar Registro">
+
+    </form>
+
+</body>
+
+</html>

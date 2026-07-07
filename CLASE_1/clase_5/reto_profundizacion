@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Panel Académico</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<section class="card">
+
+<h1>Panel Académico</h1>
+
+<h2>Curso de Desarrollo Web</h2>
+
+<p>
+Consulta la programación, recursos y recomendaciones del curso.
+</p>
+
+</section>
+
+<table>
+
+<tr>
+
+<th>Sesión</th>
+
+<th>Tema</th>
+
+<th>Duración</th>
+
+<th>Instructor</th>
+
+</tr>
+
+<tr>
+
+<td>1</td>
+
+<td>HTML</td>
+
+<td>2 horas</td>
+
+<td>Juan Pérez</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>CSS</td>
+
+<td>2 horas</td>
+
+<td>María Gómez</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>Flexbox</td>
+
+<td>3 horas</td>
+
+<td>Carlos Ruiz</td>
+
+</tr>
+
+<tr>
+
+<td>4</td>
+
+<td>JavaScript</td>
+
+<td>3 horas</td>
+
+<td>Ana Torres</td>
+
+</tr>
+
+<tr>
+
+<td>5</td>
+
+<td>Proyecto Final</td>
+
+<td>4 horas</td>
+
+<td>Luis Gómez</td>
+
+</tr>
+
+</table>
+
+<h2>Recomendaciones</h2>
+
+<ul>
+
+<li>Asistir puntualmente.</li>
+
+<li>Realizar las prácticas.</li>
+
+<li>Participar en clase.</li>
+
+<li>Consultar el material de apoyo.</li>
+
+</ul>
+
+<div class="overflow-box">
+
+Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorem
+repudiandae omnis quos autem, impedit incidunt, deleniti perspiciatis
+quaerat nostrum, earum consectetur tempore consequatur accusamus
+laboriosam reprehenderit exercitationem sed ipsum beatae.
+
+</div>
+
+</body>
+
+</html>

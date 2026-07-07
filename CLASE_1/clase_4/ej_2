@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BEM</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <h2 class="card__title">
+        Curso HTML
+    </h2>
+
+    <p class="card__text">
+        Aprende HTML desde cero.
+    </p>
+
+    <a href="#" class="card__button">
+        Ver más
+    </a>
+
+</div>
+
+<div class="card card--featured">
+
+    <h2 class="card__title">
+        Curso CSS
+    </h2>
+
+    <p class="card__text">
+        Aprende CSS moderno.
+    </p>
+
+    <a href="#" class="card__button card__button--primary">
+        Inscribirse
+    </a>
+
+</div>
+
+</body>
+
+</html>
+
+/* ========= BLOQUE ========= */
+
+.card{
+
+    width:320px;
+
+    padding:20px;
+
+    margin:20px;
+
+    border-radius:10px;
+
+    background:#f4f4f4;
+
+}
+
+/* ========= ELEMENTOS ========= */
+
+.card__title{
+
+    color:#1e3a8a;
+
+}
+
+.card__text{
+
+    color:#555;
+
+}
+
+.card__button{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    padding:10px 20px;
+
+    background:#999;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:5px;
+
+}
+
+/* ========= MODIFICADORES ========= */
+
+.card--featured{
+
+    background:#dbeafe;
+
+    border:3px solid #2563eb;
+
+}
+
+.card__button--primary{
+
+    background:#2563eb;
+
+}

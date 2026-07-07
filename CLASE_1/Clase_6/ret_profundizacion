@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Landing Flexbox</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Academia Web</h1>
+
+<nav>
+
+<a href="#">Inicio</a>
+<a href="#">Cursos</a>
+<a href="#">Nosotros</a>
+<a href="#">Contacto</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Aprende Desarrollo Web</h2>
+
+<p>Conviértete en desarrollador Full Stack.</p>
+
+</section>
+
+<section class="galeria">
+
+<div class="card card1">
+
+<span class="badge">Nuevo</span>
+
+<h3>HTML</h3>
+
+<p>Curso básico.</p>
+
+</div>
+
+<div class="card">
+
+<h3>CSS</h3>
+
+<p>Diseño web.</p>
+
+</div>
+
+<div class="card">
+
+<h3>JavaScript</h3>
+
+<p>Interactividad.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Python</h3>
+
+<p>Backend.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Git</h3>
+
+<p>Versionamiento.</p>
+
+</div>
+
+<div class="card">
+
+<h3>SQL</h3>
+
+<p>Bases de datos.</p>
+
+</div>
+
+</section>
+
+<button class="flotante">
+
+Contacto
+
+</button>
+
+</body>
+
+</html>

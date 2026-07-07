@@ -1,0 +1,57 @@
+body{
+
+    font-family:Arial, sans-serif;
+
+    background:#f4f4f4;
+
+}
+
+/* Estilo base */
+
+.box{
+
+    width:300px;
+
+    background:#dbeafe;
+
+    padding:10px;
+
+    margin:20px;
+
+}
+
+/* Padding */
+
+.padding{
+
+    padding:40px;
+
+}
+
+/* Border */
+
+.borde{
+
+    border:5px solid #2563eb;
+
+}
+
+/* Margin */
+
+.margen{
+
+    margin:50px;
+
+    border-radius:15px;
+
+}
+
+/* Overflow */
+
+.overflow{
+
+    height:120px;
+
+    overflow:auto;
+
+}

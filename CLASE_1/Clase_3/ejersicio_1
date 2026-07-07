@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tarjeta visual con CSS">
+    <title>Tarjeta de Presentación</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <section class="card">
+
+        <h1>Harold Steeven Gutiérrez Muñoz</h1>
+
+        <p class="subtitle">
+            Técnico en Refrigeración y estudiante de Desarrollo Full Stack.
+        </p>
+
+        <h2>Habilidades</h2>
+
+        <ul>
+            <li>HTML y CSS</li>
+            <li>Refrigeración Industrial</li>
+            <li>Trabajo en equipo</li>
+            <li>Aprendizaje continuo</li>
+        </ul>
+
+        <a href="#" class="card__button">Conocer más</a>
+
+    </section>
+
+</body>
+
+</html>

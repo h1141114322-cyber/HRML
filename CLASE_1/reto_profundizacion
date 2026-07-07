@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="description" content="Portal informativo académico">
+    <meta name="author" content="Tu nombre">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portal Académico</title>
+
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header>
+
+        <h1>Portal Académico</h1>
+
+        <nav>
+
+            <a href="#inicio">Inicio</a> |
+            <a href="#eventos">Eventos</a> |
+            <a href="#noticias">Noticias</a> |
+            <a href="#contacto">Contacto</a>
+
+        </nav>
+
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Inicio -->
+        <section id="inicio">
+
+            <h2>Bienvenido</h2>
+
+            <p>
+                Este portal presenta información sobre actividades académicas,
+                <strong>eventos importantes</strong> y
+                <mark>noticias institucionales</mark>.
+            </p>
+
+            <img src="images/universidad.jpg"
+                alt="Campus universitario"
+                width="600">
+
+        </section>
+
+        <!-- Eventos -->
+        <section id="eventos">
+
+            <h2>Eventos</h2>
+
+            <p>
+                Durante este semestre se realizarán conferencias,
+                <em>talleres</em> y actividades culturales.
+            </p>
+
+        </section>
+
+        <!-- Noticias -->
+        <section id="noticias">
+
+            <article>
+
+                <h2>Nueva sala de innovación</h2>
+
+                <p>
+                    La institución inauguró una moderna sala equipada con
+                    computadores y herramientas tecnológicas para apoyar
+                    el aprendizaje.
+                </p>
+
+                <span>
+                    Publicado el 6 de julio de 2026.
+                </span>
+
+            </article>
+
+        </section>
+
+        <!-- Multimedia -->
+        <section>
+
+            <h2>Video Institucional</h2>
+
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                title="Video"
+                allowfullscreen>
+            </iframe>
+
+            <p>
+
+                Más información en
+
+                <a href="https://www.mineducacion.gov.co"
+                    target="_blank">
+
+                    Ministerio de Educación
+
+                </a>
+
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer id="contacto">
+
+        <h2>Contacto</h2>
+
+        <p>
+            <small>
+                portal@institucion.edu.co
+            </small>
+        </p>
+
+        <p>
+            © 2026 Portal Académico
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

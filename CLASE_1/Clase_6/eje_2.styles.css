@@ -1,0 +1,55 @@
+body{
+
+    font-family:Arial, sans-serif;
+
+    margin:2rem;
+
+}
+
+/* Contenedor flexible */
+
+.galeria{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    align-content:flex-start;
+
+    gap:2rem;
+
+}
+
+/* Tarjetas */
+
+.tarjeta{
+
+    width:22%;
+
+    min-width:220px;
+
+    padding:2rem;
+
+    background:#e2e8f0;
+
+    border-radius:10px;
+
+}
+
+/* Modifica el orden visual */
+
+.uno{
+
+    order:2;
+
+}
+
+.dos{
+
+    order:1;
+
+}

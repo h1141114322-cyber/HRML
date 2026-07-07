@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout con Flexbox</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Mi Sitio Web</h1>
+
+        <nav>
+
+            <a href="#">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="#">Galería</a>
+            <a href="#">Contacto</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="cards">
+
+            <div class="card">
+
+                <span class="etiqueta">Nuevo</span>
+
+                <h2>HTML</h2>
+
+                <p>Aprende la estructura de una página web.</p>
+
+            </div>
+
+            <div class="card">
+
+                <h2>CSS</h2>
+
+                <p>Diseña páginas modernas.</p>
+
+            </div>
+
+            <div class="card">
+
+                <h2>JavaScript</h2>
+
+                <p>Agrega interactividad.</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <button class="boton-fijo">
+        ↑
+    </button>
+
+</body>
+
+</html>

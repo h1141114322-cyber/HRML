@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Curso de HTML y CSS</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header class="hero">
+
+    <h1>Aprende HTML y CSS</h1>
+
+    <p>Construye tus primeras páginas web profesionales.</p>
+
+    <a href="#" class="btn">Inscribirse</a>
+
+</header>
+
+<section class="beneficios">
+
+    <div class="card">
+
+        <h2>Contenido práctico</h2>
+
+        <p>Aprende desarrollando proyectos reales.</p>
+
+    </div>
+
+    <div class="card transparencia">
+
+        <h2>Clases en vivo</h2>
+
+        <p>Resuelve tus dudas con el instructor.</p>
+
+    </div>
+
+    <div class="card alfa">
+
+        <h2>Certificado</h2>
+
+        <p>Obtén un certificado al finalizar.</p>
+
+    </div>
+
+</section>
+
+<section class="cta">
+
+    <h2>¡Empieza hoy!</h2>
+
+    <a href="#" class="btn">Registrarme</a>
+
+</section>
+
+</body>
+
+</html>

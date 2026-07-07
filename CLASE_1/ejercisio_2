@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Noticia de tecnología">
+    <meta name="author" content="Tu nombre">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Noticias Tech</title>
+</head>
+
+<body>
+
+    <!-- Encabezado del sitio -->
+    <header>
+        <h1>Noticias Tech</h1>
+        <p>Las últimas novedades del mundo tecnológico.</p>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <article>
+
+            <h2>La Inteligencia Artificial continúa transformando la educación</h2>
+
+            <p>
+                <strong>Fecha:</strong> 06 de julio de 2026
+            </p>
+
+            <p>
+                <strong>Autor:</strong> Tu Nombre
+            </p>
+
+            <!-- Primera sección -->
+            <section>
+
+                <h3>Avances recientes</h3>
+
+                <img src="images/tecnologia.jpg"
+                    alt="Computador mostrando herramientas de inteligencia artificial"
+                    width="500">
+
+                <p>
+                    Las herramientas de Inteligencia Artificial permiten mejorar
+                    el aprendizaje mediante asistentes virtuales, generación de
+                    contenido y apoyo personalizado para estudiantes.
+                </p>
+
+            </section>
+
+            <!-- Segunda sección -->
+            <section>
+
+                <h3>Impacto en la educación</h3>
+
+                <p>
+                    Cada vez más instituciones incorporan plataformas con IA
+                    para fortalecer el proceso de enseñanza y aprendizaje.
+                </p>
+
+                <p>
+                    Más información en
+                    <a href="https://es.wikipedia.org/wiki/Inteligencia_artificial"
+                        target="_blank">
+                        este enlace
+                    </a>.
+                </p>
+
+            </section>
+
+        </article>
+
+        <!-- Se usa div porque este contenido no representa una sección semántica -->
+        <div>
+
+            <h3>Publicidad</h3>
+
+            <p>
+                Próximamente cursos gratuitos de programación.
+            </p>
+
+        </div>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+
+        <p>
+            © 2026 Noticias Tech
+        </p>
+
+        <p>
+            contacto@noticiastech.com
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

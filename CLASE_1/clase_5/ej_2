@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Modelo de Cajas</title>
+
+<link rel="stylesheet" href="box.css">
+
+</head>
+
+<body>
+
+<div class="box contenido">
+
+<h2>Contenido</h2>
+
+<p>Este bloque representa únicamente el contenido del elemento.</p>
+
+</div>
+
+<div class="box padding">
+
+<h2>Padding</h2>
+
+<p>Este bloque tiene mayor espacio interno gracias al padding.</p>
+
+</div>
+
+<div class="box borde">
+
+<h2>Border</h2>
+
+<p>El borde rodea completamente el contenido.</p>
+
+</div>
+
+<div class="box margen">
+
+<h2>Margin</h2>
+
+<p>Este bloque tiene un margen mayor respecto a los demás.</p>
+
+</div>
+
+<div class="box overflow">
+
+<h2>Overflow</h2>
+
+<p>
+Lorem ipsum dolor sit amet, consectetur adipisicing elit. Doloribus
+asperiores, eveniet pariatur, voluptatum voluptatem nemo ipsum
+perspiciatis maiores autem laboriosam repellat dignissimos.
+</p>
+
+</div>
+
+</body>
+
+</html>

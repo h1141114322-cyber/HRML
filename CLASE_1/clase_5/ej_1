@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Académico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <section class="card">
+
+        <h1>Curso de Desarrollo Web</h1>
+
+        <h2>Introducción a HTML y CSS</h2>
+
+        <p>
+            Este curso está diseñado para aprender los fundamentos del desarrollo de páginas web.
+        </p>
+
+        <strong>Duración: 8 semanas</strong>
+
+    </section>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Sesión</th>
+                <th>Tema</th>
+                <th>Duración</th>
+                <th>Responsable</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>1</td>
+                <td>Introducción a HTML</td>
+                <td>2 horas</td>
+                <td>Juan Pérez</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Etiquetas HTML</td>
+                <td>2 horas</td>
+                <td>María Gómez</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Introducción a CSS</td>
+                <td>3 horas</td>
+                <td>Carlos Ruiz</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Flexbox</td>
+                <td>3 horas</td>
+                <td>Ana Torres</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</body>
+
+</html>

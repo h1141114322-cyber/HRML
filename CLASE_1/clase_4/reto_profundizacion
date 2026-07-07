@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Catálogo</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<h1 id="catalogo">Catálogo de Cursos</h1>
+
+<section class="catalog">
+
+<div class="card card--featured">
+
+<h2 class="card__title">HTML</h2>
+
+<p class="card__text">Curso básico.</p>
+
+<a href="https://curso.com" class="card__button card__button--primary">Ingresar</a>
+
+</div>
+
+<div class="card">
+
+<h2 class="card__title">CSS</h2>
+
+<p class="card__text">Curso intermedio.</p>
+
+<a href="manual.pdf" class="card__button">Manual</a>
+
+</div>
+
+<div class="card">
+
+<h2 class="card__title">JavaScript</h2>
+
+<p class="card__text">Curso avanzado.</p>
+
+<a href="#" class="card__button">Ver</a>
+
+</div>
+
+<div class="card">
+
+<h2 class="card__title">Python</h2>
+
+<p class="card__text">Programación.</p>
+
+<a href="#" class="card__button">Inscribirse</a>
+
+</div>
+
+</section>
+
+<ul class="lista">
+
+<li>HTML</li>
+
+<li>CSS</li>
+
+<li>JavaScript</li>
+
+<li>Python</li>
+
+<li></li>
+
+</ul>
+
+</body>
+
+</html>

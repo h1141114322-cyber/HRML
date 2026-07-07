@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Galería Flexible</title>
+
+<link rel="stylesheet" href="galeria.css">
+
+</head>
+
+<body>
+
+<h1>Galería de Cursos</h1>
+
+<p>Explora nuestros cursos disponibles.</p>
+
+<section class="galeria">
+
+<div class="tarjeta uno">
+<h2>HTML</h2>
+<p>Curso básico.</p>
+<span>Web</span>
+<a href="#">Ver</a>
+</div>
+
+<div class="tarjeta dos">
+<h2>CSS</h2>
+<p>Curso intermedio.</p>
+<span>Diseño</span>
+<a href="#">Ver</a>
+</div>
+
+<div class="tarjeta">
+<h2>JavaScript</h2>
+<p>Interactividad.</p>
+<span>Frontend</span>
+<a href="#">Ver</a>
+</div>
+
+<div class="tarjeta">
+<h2>Python</h2>
+<p>Programación.</p>
+<span>Backend</span>
+<a href="#">Ver</a>
+</div>
+
+<div class="tarjeta">
+<h2>Git</h2>
+<p>Control de versiones.</p>
+<span>Herramientas</span>
+<a href="#">Ver</a>
+</div>
+
+<div class="tarjeta">
+<h2>SQL</h2>
+<p>Bases de datos.</p>
+<span>Datos</span>
+<a href="#">Ver</a>
+</div>
+
+<div class="tarjeta">
+<h2>React</h2>
+<p>Framework.</p>
+<span>Frontend</span>
+<a href="#">Ver</a>
+</div>
+
+<div class="tarjeta">
+<h2>Node.js</h2>
+<p>Servidor.</p>
+<span>Backend</span>
+<a href="#">Ver</a>
+</div>
+
+</section>
+
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Horario académico semanal">
+    <meta name="author" content="Tu Nombre">
+    <title>Horario Académico</title>
+</head>
+
+<body>
+
+    <h1>Horario Académico Semanal</h1>
+
+    <p>
+        A continuación se presenta la programación de las clases de la semana.
+    </p>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>Día</th>
+            <th>Hora</th>
+            <th>Responsable</th>
+            <th>Temas</th>
+        </tr>
+
+        <tr>
+            <td>Lunes</td>
+            <td>8:00 - 10:00</td>
+            <td>Juan Pérez</td>
+            <td>
+                <ul>
+                    <li>Introducción a HTML</li>
+                    <li>Estructura básica</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Martes</td>
+            <td>10:00 - 12:00</td>
+            <td>María Gómez</td>
+            <td>
+                <ul>
+                    <li>Etiquetas de texto</li>
+                    <li>Encabezados y párrafos</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Miércoles</td>
+            <td>8:00 - 10:00</td>
+            <td>Carlos Ruiz</td>
+            <td>
+                <ul>
+                    <li>Tablas HTML</li>
+                    <li>Filas y columnas</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Jueves</td>
+            <td>2:00 - 4:00</td>
+            <td>Ana Torres</td>
+            <td>
+                <ul>
+                    <li>Listas ordenadas</li>
+                    <li>Listas no ordenadas</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Viernes</td>
+            <td>9:00 - 11:00</td>
+            <td>Luis Martínez</td>
+            <td>
+                <ul>
+                    <li>Práctica HTML</li>
+                    <li>Resolución de dudas</li>
+                </ul>
+            </td>
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <blockquote>
+        "La educación es el arma más poderosa para cambiar el mundo."
+    </blockquote>
+
+</body>
+
+</html>

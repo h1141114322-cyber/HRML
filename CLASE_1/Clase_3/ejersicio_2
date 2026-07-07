@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Laboratorio CSS</title>
+
+<link rel="stylesheet" href="laboratorio.css">
+
+</head>
+
+<body>
+
+<h1>Laboratorio CSS</h1>
+
+<div class="box">
+    Caja Normal
+</div>
+
+<div class="box featured">
+    Caja Featured
+</div>
+
+<div class="box transparent">
+    Caja con Opacity
+</div>
+
+<div class="box variable">
+    Caja usando Variables
+</div>
+
+<div class="box alpha">
+    Fondo con canal alfa
+</div>
+
+</body>
+
+</html>

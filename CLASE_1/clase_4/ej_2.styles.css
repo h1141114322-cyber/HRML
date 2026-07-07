@@ -1,0 +1,92 @@
+/* Selector por etiqueta */
+body{
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #f5f5f5;
+}
+
+/* Selector por ID */
+#catalogo{
+    text-align: center;
+    color: #1e40af;
+}
+
+/* Contenedor del catálogo */
+.catalog{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* ========= BLOQUE ========= */
+.card{
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #eeeeee;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,.2);
+}
+
+/* ========= ELEMENTOS ========= */
+.card__title{
+    color:#1e40af;
+}
+
+.card__text{
+    color:#555;
+}
+
+.card__button{
+    display:inline-block;
+    padding:10px 20px;
+    margin-top:15px;
+    background:gray;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* ========= MODIFICADORES ========= */
+.card--featured{
+    background:#dbeafe;
+    border:2px solid #2563eb;
+}
+
+.card__button--primary{
+    background:#2563eb;
+}
+
+/* Selectores por atributo */
+[href^="https"]{
+    color:green;
+}
+
+[href$=".pdf"]{
+    color:red;
+}
+
+/* Pseudoclases */
+.lista li:first-child{
+    color:blue;
+}
+
+.lista li:last-child{
+    background:yellow;
+}
+
+.lista li:nth-child(2){
+    font-weight:bold;
+}
+
+.lista li:empty{
+    height:20px;
+    background:black;
+}
+
+/* Hover */
+.card__button:hover{
+    background:#1d4ed8;
+    opacity:.9;
+}

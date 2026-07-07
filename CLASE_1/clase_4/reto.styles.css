@@ -1,0 +1,63 @@
+/* ========= BLOQUE ========= */
+
+.card{
+
+    width:320px;
+
+    padding:20px;
+
+    margin:20px;
+
+    border-radius:10px;
+
+    background:#f4f4f4;
+
+}
+
+/* ========= ELEMENTOS ========= */
+
+.card__title{
+
+    color:#1e3a8a;
+
+}
+
+.card__text{
+
+    color:#555;
+
+}
+
+.card__button{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    padding:10px 20px;
+
+    background:#999;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:5px;
+
+}
+
+/* ========= MODIFICADORES ========= */
+
+.card--featured{
+
+    background:#dbeafe;
+
+    border:3px solid #2563eb;
+
+}
+
+.card__button--primary{
+
+    background:#2563eb;
+
+}

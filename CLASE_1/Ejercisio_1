@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Mi primera página HTML">
+    <meta name="author" content="Tu nombre">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi Primera Página HTML</title>
+
+    <!-- Favicon (Opcional) -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+
+    <!-- Encabezado principal -->
+    <h1>Bienvenido a mi primera página web</h1>
+
+    <!-- Información personal -->
+    <h2>¿Quién soy?</h2>
+
+    <p>
+        Hola, mi nombre es <strong>Tu Nombre</strong> y estoy aprendiendo
+        <mark>desarrollo web</mark>.
+    </p>
+
+    <!-- Estudios -->
+    <h2>Mis estudios</h2>
+
+    <p>
+        Actualmente estudio <em>programación</em> y estoy aprendiendo HTML,
+        CSS y JavaScript.
+    </p>
+
+    <!-- Información adicional -->
+    <p>
+        Este es mi <span>primer proyecto</span>.
+        <small>Pronto crearé páginas más avanzadas.</small>
+    </p>
+
+</body>
+
+</html>
